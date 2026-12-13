@@ -27,7 +27,7 @@
   <p class="meta">QadaPath · Last updated: December 13, 2026</p>
 
   <div class="summary">
-    <strong>In plain words:</strong> QadaPath works on your phone. It has no account, no ads and no analytics. Your prayer marks, Qada counts and settings stay on your device. We don’t run a server that receives your data, and we never sell or share it.
+    <strong>In plain words:</strong> QadaPath has no account, ads, analytics or crash-reporting service. Prayer and Qada records and settings are stored in the app’s private storage on your device; we do not operate a QadaPath server that receives them. If you use GPS, your device’s geocoding service may receive coordinates to provide a place name. Device backup may also copy app data. Details are below.
   </div>
 
   <h2>1. Who we are</h2>
@@ -35,15 +35,16 @@
 
   <h2>2. Information the app uses</h2>
   <ul>
-    <li><strong>Approximate location (optional).</strong> If you allow it, the app reads your approximate location to calculate prayer times and to detect your time zone and country. If you say no, you can choose a city by hand. The app does not ask for background location permission, so it reads your location only while you use it.</li>
-    <li><strong>Prayer and Qada records.</strong> Which prayers you marked, your Qada counts and plan, the date you started tracking, and your preferences (calculation method, Asr setting, reminder settings, city). These are stored only in a database on your phone.</li>
-    <li><strong>Notifications.</strong> Reminders are scheduled on your phone. The app asks for notification permission and, on some phones, for permission to set exact alarms so reminders arrive on time. No reminder data is sent anywhere.</li>
+    <li><strong>Location (optional).</strong> If you choose GPS location and grant permission, the app reads your device’s location while the app is in use to calculate prayer times and determine a city, country and time zone. The app does not request background location access or continuously track you. The selected GPS location, including its coordinates, city name, country code and time zone, is saved in the app’s local database. You can instead choose a city manually and deny location permission.</li>
+    <li><strong>Prayer and Qada records.</strong> The app stores prayer completion and missed-prayer records, dates, Qada plan details, tracking start date, and preferences such as city, calculation method, Asr setting, theme and reminder settings. These are stored in the app’s local database on your device.</li>
+    <li><strong>Notifications.</strong> Reminder schedules are created locally on your device. The app may ask for notification permission and, on Android, permission to schedule exact alarms. The app does not send your prayer records or reminder schedule to a QadaPath server.</li>
   </ul>
 
-  <h2>3. Services that may receive your location</h2>
+  <h2>3. Location services and data sharing</h2>
   <ul>
-    <li><strong>Your phone’s place-name service.</strong> To turn coordinates into a city or country name, the app uses the geocoding service built into your phone. On most Android phones this is provided by Google and may send your approximate coordinates over the internet, under Google’s own privacy policy. We do not receive this information.</li>
-    <li><strong>Google Play.</strong> Google handles installing and updating the app and any purchase, under Google’s terms and privacy policy.</li>
+    <li><strong>Reverse geocoding.</strong> When GPS is used, the app asks the geocoding service provided by your device’s operating system to turn coordinates into a city or country name. Depending on your device and service provider, this may send coordinates to that provider. For example, Android devices may use a Google-provided service. That provider’s own privacy terms apply. The app receives the resulting place details, but we do not operate that service or receive your coordinates through a QadaPath server.</li>
+    <li><strong>Time-zone lookup.</strong> The app uses bundled time-zone boundary data to map GPS coordinates to a time zone. This lookup is performed on-device and does not require a network request.</li>
+    <li><strong>Our use and sharing.</strong> We do not sell your information, operate a server that receives your app records, or use advertising, analytics or crash-reporting services. The device geocoding service described above may receive coordinates. Device backup may also copy app data as described below.</li>
   </ul>
 
   <h2>4. What we do not do</h2>
@@ -51,22 +52,22 @@
     <li>We do not ask you to create an account.</li>
     <li>We do not show ads.</li>
     <li>We do not use analytics or crash-reporting services.</li>
-    <li>We do not sell, rent or share your information.</li>
+    <li>We do not sell or rent your information.</li>
     <li>We do not access your contacts, photos, microphone or camera.</li>
   </ul>
 
   <h2>5. Your choices and deleting your data</h2>
-  <p>You can decline location permission, turn off reminders in the app or in your phone’s settings, and remove all of your data at any time by clearing the app’s storage or uninstalling it. Because your records live only on your phone, we are not able to see or delete them for you.</p>
-  <p>If your phone’s backup is turned on, Android may include the app’s data in your Google backup, according to your phone’s settings and Google’s terms.</p>
+  <p>You can decline location permission and choose a city manually. You can turn reminders off in the app or your device settings. You can remove locally stored app data by clearing the app’s storage or uninstalling the app. We cannot access or delete data stored only on your device for you.</p>
+  <p>If device backup is enabled, your device may include app data in a platform backup, such as Google backup on Android or iCloud backup on Apple devices. Backup data is handled under the platform provider’s terms and privacy practices. Clearing or uninstalling the app may not immediately remove a separate backup copy.</p>
 
   <h2>6. Children</h2>
-  <p>The app is not directed at children under 13, and we do not knowingly collect personal information from anyone.</p>
+  <p>QadaPath is not directed at children under 13. The app has no account system and does not send prayer or Qada records to a QadaPath server. Location processing by the device’s geocoding provider is described above.</p>
 
   <h2>7. Security</h2>
-  <p>Your records are kept in the app’s private storage on your phone. Because we do not operate a server that receives them, we have nothing to leak, but you should still protect your phone with a screen lock.</p>
+  <p>App records are stored in the app’s private storage on your device. No method of storage is completely risk-free, and device backups may create separate copies. Protect your device and review its backup and security settings.</p>
 
   <h2>8. Changes to this policy</h2>
-  <p>If we change how the app handles information, we will update this page and the date at the top. Material changes will also be mentioned in the app or its store listing.</p>
+  <p>This policy describes the app’s current features and data practices as of the date above. If a future app update changes what information is accessed, stored or shared, we will update this policy and its date to reflect those changes. Please review it when the app is updated.</p>
 
   <h2>9. Contact</h2>
   <p>Questions about this policy: <a href="mailto:QadaPath@gmail.com">QadaPath@gmail.com</a>.</p>
